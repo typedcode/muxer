@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="muxer" width="276">
+  <img src="logo.png" alt="muxer" width="282">
 </p>
 
 # muxer

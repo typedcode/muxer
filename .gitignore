@@ -1,0 +1,10 @@
+# Binary
+/muxer
+
+# GoReleaser output
+/dist/
+
+# Go test artifacts
+*.test
+*.out
+coverage.*
